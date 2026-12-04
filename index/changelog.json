@@ -1,5 +1,22 @@
 [
  {
+  "at": "2026-12-04T07:52:03+00:00",
+  "added": [],
+  "removed": [
+   "figma/figma-code-workflows~2"
+  ],
+  "updated": [
+   "figma/figma-code-workflows",
+   "stripe/plugin/stripe-implementation-planner",
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 1,
+   "updated": 3
+  }
+ },
+ {
   "at": "2026-12-03T07:07:02+00:00",
   "added": [
    "figma/figma-code-workflows~2"
