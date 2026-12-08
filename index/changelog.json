@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-08T01:55:56+00:00",
+  "added": [],
+  "removed": [
+   "huggingface/huggingface-lora-space-builder"
+  ],
+  "updated": [
+   "huggingface/hf-cli",
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 1,
+   "updated": 2
+  }
+ },
+ {
   "at": "2026-12-06T07:25:51+00:00",
   "added": [],
   "removed": [],
