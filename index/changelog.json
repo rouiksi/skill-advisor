@@ -1,5 +1,24 @@
 [
  {
+  "at": "2026-12-09T20:48:44+00:00",
+  "added": [
+   "figma/figma-add-prototyping"
+  ],
+  "removed": [
+   "figma/figma-weave-workflows"
+  ],
+  "updated": [
+   "figma/figma-code-workflows",
+   "figma/figma-generate-diagram",
+   "stripe/plugin/stripe-best-practices"
+  ],
+  "counts": {
+   "added": 1,
+   "removed": 1,
+   "updated": 3
+  }
+ },
+ {
   "at": "2026-12-09T03:45:24+00:00",
   "added": [
    "anthropic-knowledge-work/common-room/contact-actions",
