@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-09T03:45:24+00:00",
+  "added": [
+   "anthropic-knowledge-work/common-room/contact-actions",
+   "anthropic-knowledge-work/common-room/manager-report",
+   "anthropic-knowledge-work/common-room/roi-attribution",
+   "anthropic-knowledge-work/common-room/watchlist"
+  ],
+  "removed": [],
+  "updated": [
+   "anthropic-knowledge-work/common-room/account-research",
+   "anthropic-knowledge-work/common-room/call-prep",
+   "anthropic-knowledge-work/common-room/compose-outreach",
+   "anthropic-knowledge-work/common-room/contact-research",
+   "anthropic-knowledge-work/common-room/prospect",
+   "anthropic-knowledge-work/common-room/weekly-prep-brief",
+   "stripe/plugin/stripe-best-practices"
+  ],
+  "counts": {
+   "added": 4,
+   "removed": 0,
+   "updated": 7
+  }
+ },
+ {
   "at": "2026-12-08T18:14:51+00:00",
   "added": [
    "cloudflare/programmable-flow-protection",
