@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-10T14:24:32+00:00",
+  "added": [
+   "huggingface/hf-jobs",
+   "huggingface/hf-jobs~2",
+   "huggingface/hf-sandbox",
+   "huggingface/hf-sandbox~2",
+   "huggingface/hf-share-trace",
+   "huggingface/hf-space-artifact",
+   "huggingface/hf-space-static"
+  ],
+  "removed": [],
+  "updated": [
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 7,
+   "removed": 0,
+   "updated": 1
+  }
+ },
+ {
   "at": "2026-12-09T20:48:44+00:00",
   "added": [
    "figma/figma-add-prototyping"
