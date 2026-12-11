@@ -1,5 +1,25 @@
 [
  {
+  "at": "2026-12-11T09:12:23+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "anthropic-plugins/champion-kit/climb",
+   "anthropic-plugins/champion-kit/faq",
+   "anthropic-plugins/champion-kit/hackathon",
+   "anthropic-plugins/champion-kit/maturity",
+   "anthropic-plugins/champion-kit/patterns",
+   "anthropic-plugins/champion-kit/routines",
+   "stripe/plugin/stripe-directory",
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 8
+  }
+ },
+ {
   "at": "2026-12-10T14:24:32+00:00",
   "added": [
    "huggingface/hf-jobs",
