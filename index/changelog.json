@@ -1,5 +1,22 @@
 [
  {
+  "at": "2026-12-12T05:50:41+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "huggingface/hf-cli",
+   "vercel/vercel-composition-patterns",
+   "vercel/vercel-react-best-practices",
+   "vercel/vercel-react-native-skills",
+   "vercel/vercel-react-view-transitions"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 5
+  }
+ },
+ {
   "at": "2026-12-11T09:12:23+00:00",
   "added": [],
   "removed": [],

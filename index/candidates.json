@@ -26,7 +26,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
-  "version": "dd3bb0bf33ee"
+  "version": "92120e84a4f3"
  },
  {
   "id": "superpowers/diagnosing-superpowers",
@@ -55,7 +55,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/diagnosing-superpowers",
-  "version": "3143de8695c5"
+  "version": "ab305a571efe"
  },
  {
   "id": "superpowers/dispatching-parallel-agents",
@@ -113,7 +113,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
-  "version": "deaf176fa179"
+  "version": "a567f05258a0"
  },
  {
   "id": "superpowers/finishing-a-development-branch",
@@ -142,7 +142,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
-  "version": "8db5a922b242"
+  "version": "7824c297fbe2"
  },
  {
   "id": "superpowers/receiving-code-review",
@@ -200,7 +200,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
-  "version": "2180e14a448e"
+  "version": "945314838339"
  },
  {
   "id": "superpowers/subagent-driven-development",
@@ -227,7 +227,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development",
-  "version": "1baf70e307bd"
+  "version": "f1fb1d55d7d3"
  },
  {
   "id": "superpowers/systematic-debugging",
@@ -255,7 +255,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
-  "version": "c62d00f6a4aa"
+  "version": "d88f49c61485"
  },
  {
   "id": "superpowers/test-driven-development",
@@ -311,7 +311,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
-  "version": "8cfb86f12126"
+  "version": "6bbbcfc3efe0"
  },
  {
   "id": "superpowers/using-superpowers",
@@ -397,7 +397,7 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
-  "version": "a6c67c190006"
+  "version": "8b9dc99f47da"
  },
  {
   "id": "superpowers/writing-skills",
@@ -423,6 +423,6 @@
    "codex"
   ],
   "url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
-  "version": "c2e7eb235ef1"
+  "version": "21b769f1581e"
  }
 ]
