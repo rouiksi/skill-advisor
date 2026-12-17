@@ -1,5 +1,18 @@
 [
  {
+  "at": "2026-12-17T12:56:06+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "huggingface/hf-cli"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 1
+  }
+ },
+ {
   "at": "2026-12-16T23:59:59+00:00",
   "added": [],
   "removed": [],
