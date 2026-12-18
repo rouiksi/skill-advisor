@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-18T05:14:11+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "stripe/plugin/stripe-best-practices",
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 2
+  }
+ },
+ {
   "at": "2026-12-17T22:00:08+00:00",
   "added": [],
   "removed": [],
