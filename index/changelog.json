@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-18T21:55:05+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "anthropic-plugins/claude-for-manufacturing/customer-inquiry-intake",
+   "anthropic-plugins/claude-for-manufacturing/daily-production-report",
+   "anthropic-plugins/claude-for-manufacturing/morning-plant-pulse",
+   "anthropic-plugins/claude-for-manufacturing/quote-build",
+   "anthropic-plugins/claude-for-manufacturing/rfq-to-quote",
+   "stripe/plugin/stripe-best-practices"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 6
+  }
+ },
+ {
   "at": "2026-12-18T05:14:11+00:00",
   "added": [],
   "removed": [],
