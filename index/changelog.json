@@ -1,5 +1,18 @@
 [
  {
+  "at": "2026-12-23T22:52:30+00:00",
+  "added": [],
+  "removed": [],
+  "updated": [
+   "stripe/plugin/stripe-projects"
+  ],
+  "counts": {
+   "added": 0,
+   "removed": 0,
+   "updated": 1
+  }
+ },
+ {
   "at": "2026-12-22T23:00:10+00:00",
   "added": [
    "anthropic-plugins/champion-kit/climb",
